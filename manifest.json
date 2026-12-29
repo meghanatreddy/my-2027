@@ -1,0 +1,1 @@
+{"name": "My 2027 board", "short_name": "2027", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#f6d5cb", "theme_color": "#f6d5cb", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
